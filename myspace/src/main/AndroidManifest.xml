@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Essential Network & Internet Permissions -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+
+    <!-- Account Manager Permission for Google Account Retrieval -->
+    <uses-permission android:name="android.permission.GET_ACCOUNTS" />
+
+    <!-- Storage Permissions for All Android Versions -->
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" android:maxSdkVersion="32" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" android:maxSdkVersion="29" />
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+    <uses-permission android:name="android.permission.READ_MEDIA_VIDEO" />
+    <uses-permission android:name="android.permission.READ_MEDIA_AUDIO" />
+
+    <!-- Biometrics & Security Permissions -->
+    <uses-permission android:name="android.permission.USE_BIOMETRIC" />
+
+    <!-- Services & Notifications Permissions -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <application
+        android:allowBackup="true"
+        android:hardwareAccelerated="true"
+        android:icon="@drawable/ic_vault_logo"
+        android:label="@string/app_name"
+        android:requestLegacyExternalStorage="true"
+        android:roundIcon="@drawable/ic_vault_logo"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.MySpace"
+        android:usesCleartextTraffic="true">
+
+        <!-- Splash Activity -->
+        <activity
+            android:name=".ui.splash.SplashActivity"
+            android:exported="true"
+            android:theme="@style/Theme.MySpace">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Onboarding Activity -->
+        <activity
+            android:name=".ui.onboarding.OnboardingActivity"
+            android:exported="false"
+            android:theme="@style/Theme.MySpace" />
+
+        <!-- Authentication Activity (Login & Register) -->
+        <activity
+            android:name=".ui.auth.AuthActivity"
+            android:exported="false"
+            android:theme="@style/Theme.MySpace" />
+
+        <!-- Main Dashboard Activity -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="false"
+            android:theme="@style/Theme.MySpace" />
+
+        <!-- Fullscreen Media Viewer Activity -->
+        <activity
+            android:name=".ui.viewer.MediaViewerActivity"
+            android:exported="false"
+            android:theme="@style/Theme.MySpace" />
+
+        <!-- PDF & Document Viewer Activity -->
+        <activity
+            android:name=".ui.viewer.DocumentViewerActivity"
+            android:exported="false"
+            android:theme="@style/Theme.MySpace" />
+
+    </application>
+
+</manifest>

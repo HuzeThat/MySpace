@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Main Application Theme (Internal Screens: Home, Files, Backup, Profile) -->
+    <color name="primary">#1565C0</color>
+    <color name="primary_dark">#0D47A1</color>
+    <color name="primary_light">#E3F2FD</color>
+    <color name="accent">#00B0FF</color>
+
+    <color name="category_photos">#E91E63</color>
+    <color name="category_videos">#9C27B0</color>
+    <color name="category_documents">#FF9800</color>
+    <color name="category_other">#009688</color>
+
+    <color name="card_background">#FFFFFF</color>
+    <color name="background">#F5F7FA</color>
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="divider">#BDBDBD</color>
+
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Standalone Login Screen Specific Theme (Dark & Gold) -->
+    <color name="login_bg">#0D0D0D</color>
+    <color name="login_card_bg">#141414</color>
+    <color name="login_gold">#FFC107</color>
+    <color name="login_gold_subtitle">#D4A373</color>
+    <color name="login_input_bg">#1A1A1A</color>
+    <color name="login_input_border">#DC2626</color>
+    <color name="login_text_gray">#71717A</color>
+    <color name="login_green">#22C55E</color>
+</resources>

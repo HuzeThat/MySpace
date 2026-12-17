@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "514909862910",
+    "project_id": "myspace-a701e",
+    "storage_bucket": "myspace-a701e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:514909862910:android:35fc125643a0c52fd49eaf",
+        "android_client_info": {
+          "package_name": "com.example.myapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCgHt_F592rIeM1CY0S2_P3BMZN7KI6m0E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

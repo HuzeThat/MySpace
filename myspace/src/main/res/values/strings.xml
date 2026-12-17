@@ -1,0 +1,71 @@
+<resources>
+    <string name="app_name">MySpace</string>
+    <string name="app_tagline">Your files. Protected in Cloud.</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_files">Files</string>
+    <string name="nav_photos">Photos</string>
+    <string name="nav_videos">Videos</string>
+    <string name="nav_backup">Backup</string>
+    <string name="nav_profile">Profile</string>
+    <string name="nav_others">Others</string>
+
+    <!-- Dashboard / Home -->
+    <string name="greeting_user">Welcome back,</string>
+    <string name="user_name">Al-Huze</string>
+    <string name="storage_used_title">Cloud Storage Used</string>
+    <string name="cloud_plan_title">1.0 TB Ultimate Cloud Plan</string>
+    <string name="storage_used_format">%1$s of %2$s Cloud Used</string>
+    <string name="storage_free_format">%1$s Cloud Free</string>
+    <string name="quick_actions">Cloud Quick Actions</string>
+    <string name="recent_files">Recent Cloud Files</string>
+    <string name="view_all">View All</string>
+    <string name="no_recent_files">No cloud files found</string>
+
+    <!-- Quick Actions -->
+    <string name="action_upload_file">Upload to Cloud</string>
+    <string name="action_upload_photo">Cloud Photo</string>
+    <string name="action_upload_video">Cloud Video</string>
+    <string name="action_create_folder">Create Cloud Folder</string>
+    <string name="action_backup_now">Cloud Backup</string>
+    <string name="action_download">Download</string>
+
+    <!-- Status Messages -->
+    <string name="download_started">Downloading file to Downloads folder...</string>
+    <string name="download_completed">File downloaded successfully</string>
+    <string name="download_failed">Download failed</string>
+
+    <!-- Categories -->
+    <string name="category_photos">Photos</string>
+    <string name="category_videos">Videos</string>
+    <string name="category_documents">Documents</string>
+    <string name="category_audio">Audio</string>
+    <string name="category_other">Other</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title_1">Cloud File Storage</string>
+    <string name="onboarding_desc_1">Keep all your files safely stored and accessible anywhere in your secure Cloud Vault.</string>
+
+    <string name="onboarding_title_2">Organize Photos &amp; Media</string>
+    <string name="onboarding_desc_2">Browse high-speed cloud photos and video libraries grouped automatically.</string>
+
+    <string name="onboarding_title_3">Cloud Backups</string>
+    <string name="onboarding_desc_3">Schedule automated encrypted backups directly to your personal Cloud Storage.</string>
+
+    <string name="onboarding_title_4">Instant Restore</string>
+    <string name="onboarding_desc_4">Restore your files, photos, and backups from the Cloud to any device anytime.</string>
+
+    <string name="btn_next">Next</string>
+    <string name="btn_skip">Skip</string>
+    <string name="btn_get_started">Get Started</string>
+
+    <!-- Settings & Profile -->
+    <string name="profile_title">Profile &amp; Cloud Settings</string>
+    <string name="security_app_lock">App Lock (PIN / Biometric)</string>
+    <string name="automatic_backup">Automatic Cloud Backup</string>
+    <string name="storage_management">Cloud Storage Management</string>
+    <string name="favorites">Cloud Favorites</string>
+    <string name="trash">Cloud Trash</string>
+    <string name="about_app">About MySpace Cloud</string>
+</resources>
